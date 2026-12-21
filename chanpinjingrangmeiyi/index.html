@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>产品精产品精_产品精官网平台_产品精选品商城</title>
+<meta name="description" content="产品精官方平台，聚合产品精选品、产品精官网服务与产品精精选商城，提供产品精批发、产品精品控与产品精资讯，助您高效完成产品精采购。">
+<meta name="keywords" content="产品精,产品精官网,产品精选品,产品精商城,产品精批发,产品精品控">
+<link rel="canonical" href="https://www.chanpinjing.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="产品精产品精_产品精官网平台_产品精选品商城">
+<meta property="og:description" content="产品精官方平台，聚合产品精选品、产品精官网服务与产品精精选商城，提供产品精批发、产品精品控与产品精资讯。">
+<meta property="og:site_name" content="产品精">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "产品精",
+      "url": "https://www.chanpinjing.example/",
+      "description": "产品精官方平台，提供产品精选品、产品精品控与产品精采购服务。",
+      "foundingDate": "2019-05-18",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressLocality": "深圳市",
+        "streetAddress": "南山区精工路 88 号产品精大厦"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "400-880-6620",
+        "contactType": "customer service",
+        "areaServed": "CN",
+        "availableLanguage": "zh-CN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "产品精官网",
+      "url": "https://www.chanpinjing.example/",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.chanpinjing.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f78;
+  --brand-dark:#144d54;
+  --brand-light:#e3f2f3;
+  --accent:#d98324;
+  --accent-soft:#fdf1e2;
+  --ink:#1b2b2d;
+  --ink-soft:#4a5f62;
+  --line:#d5e2e3;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,77,84,.10);
+  --shadow-hover:0 14px 36px rgba(20,77,84,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);outline:none;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,3.6vw,2.6rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);}
+h3{font-size:1.1rem;}
+p{margin:0 0 1em;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:1px;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.45rem;flex:0 0 auto;
+}
+.logo::before{
+  content:"";width:.95rem;height:.95rem;border-radius:4px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand-light);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.main-nav{margin-left:auto;}
+.main-nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(125deg,#144d54 0%,#1f6f78 45%,#2b8b95 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(217,131,36,.35),transparent 45%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;padding:4rem 0 4.4rem;}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero .lead{font-size:1.05rem;color:#dff0f1;max-width:34em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 1.6rem;padding:0;list-style:none;}
+.hero-tags li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .75rem;border-radius:999px;font-size:.86rem;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(217,131,36,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(217,131,36,.45);color:#fff;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:10px;aspect-ratio:16/11;object-fit:cover;width:100%;}
+.hero-card figcaption{font-size:.86rem;color:#dff0f1;padding:.7rem .2rem .2rem;}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;border-top:1px solid rgba(255,255,255,.2);padding-top:1.6rem;margin-top:2.4rem;}
+.stats dt{font-size:1.45rem;font-weight:800;color:#fff;}
+.stats dd{margin:0;font-size:.85rem;color:#cfe6e8;}
+
+/* sections */
+section{padding:3.6rem 0;}
+.section-head{max-width:46em;margin-bottom:2rem;}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;color:var(--brand);
+  background:var(--brand-light);padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;font-weight:600;
+}
+.section-head p{color:var(--ink-soft);}
+
+/* filter + cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center;}
+.chip{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-soft);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem .95rem;font-size:.9rem;
+  min-width:11rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-light);}
+.filter-tip{font-size:.86rem;color:var(--ink-soft);margin-bottom:1rem;min-height:1.4em;}
+
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd8da;}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1;gap:.35rem;}
+.card h3{margin:0;font-size:1.02rem;}
+.card .meta{font-size:.82rem;color:var(--ink-soft);}
+.card .desc{font-size:.9rem;color:var(--ink-soft);margin:0;flex:1;}
+.card-foot{display:flex;align-items:center;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.28rem .7rem;font-size:.84rem;cursor:pointer;color:var(--ink-soft);
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a65e12;font-weight:600;}
+.fav-btn{
+  margin-left:auto;border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.28rem .7rem;font-size:.84rem;cursor:pointer;color:var(--ink-soft);transition:all .2s;
+}
+.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.fav-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600;}
+.tag{
+  font-size:.76rem;background:var(--brand-light);color:var(--brand-dark);
+  padding:.1rem .55rem;border-radius:6px;
+}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem;}
+.pillar{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem;}
+.pillar strong{display:block;color:var(--brand-dark);font-size:1.02rem;margin-bottom:.25rem;}
+.pillar span{font-size:.88rem;color:var(--ink-soft);}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;
+  position:relative;transition:box-shadow .2s,transform .2s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  display:block;font-weight:800;color:var(--accent);font-size:1.3rem;margin-bottom:.4rem;
+}
+.step h3{margin:0 0 .35rem;font-size:1rem;}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* news */
+.news-layout{display:grid;grid-template-columns:1.6fr 1fr;gap:2rem;}
+.news-list{display:grid;gap:1.1rem;}
+.news-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#bcd8da;box-shadow:var(--shadow);}
+.news-item h3{margin:0 0 .3rem;font-size:1.05rem;}
+.news-item .date{font-size:.8rem;color:var(--ink-soft);letter-spacing:.5px;}
+.news-item p{font-size:.92rem;color:var(--ink-soft);margin:.5rem 0 0;}
+.side-box{
+  background:linear-gradient(160deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:1.5rem;height:fit-content;
+}
+.side-box h3{color:#fff;}
+.side-box p{color:#d9ecee;font-size:.92rem;}
+.side-box ul{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.side-box li{font-size:.9rem;padding-left:1.1rem;position:relative;color:#e7f4f5;}
+.side-box li::before{content:"◆";position:absolute;left:0;color:var(--accent);font-size:.7rem;top:.35rem;}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:60em;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .arrow{color:var(--brand);transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .faq-q .arrow{transform:rotate(90deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem;}
+
+/* contact / footer */
+.cta-band{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:2.2rem;display:grid;grid-template-columns:1.3fr auto;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{margin-bottom:.3rem;}
+.cta-band p{margin:0;color:var(--ink-soft);}
+.site-footer{background:#12343a;color:#c6dde0;padding:2.8rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.site-footer a{color:#c6dde0;font-size:.9rem;}
+.site-footer a:hover{color:var(--accent);}
+.site-footer p{font-size:.9rem;color:#a9c7cb;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.84rem;color:#93b3b7;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* floating buttons + toast */
+.float-bar{position:fixed;right:1.1rem;bottom:1.4rem;display:flex;flex-direction:column;gap:.6rem;z-index:70;}
+.float-btn{
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:.74rem;cursor:pointer;box-shadow:var(--shadow);
+  display:grid;place-items:center;transition:transform .18s,background .2s,color .2s;
+}
+.float-btn:hover{transform:translateY(-3px);background:var(--brand);color:#fff;}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s,transform .18s;}
+#toTop.show{opacity:1;pointer-events:auto;}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:#12343a;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(11,36,40,.55);display:none;place-items:center;z-index:100;padding:1.2rem;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:34rem;width:100%;padding:1.6rem;box-shadow:var(--shadow-hover);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0;}
+.modal label{display:block;font-size:.88rem;font-weight:600;margin:1rem 0 .35rem;color:var(--ink-soft);}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.92rem;
+  background:#fff;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light);}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.3rem;}
+.btn-outline{background:#fff;border-color:var(--line);color:var(--ink-soft);}
+.btn-outline:hover{border-color:var(--brand);color:var(--brand-dark);}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 0 3.2rem;}
+  .about-grid{grid-template-columns:1fr;}
+  .news-layout{grid-template-columns:1fr;}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta-band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{flex-basis:100%;margin-left:0;max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .main-nav.open{max-height:520px;}
+  .main-nav ul{flex-direction:column;gap:.1rem;padding:.4rem 0 .8rem;border-top:1px solid var(--line);}
+  .main-nav a{padding:.6rem .8rem;}
+  .stats{grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .pillars{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;min-width:0;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+  .cta-band{padding:1.5rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="产品精官网首页">产品精</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#selection">产品精精选</a></li>
+        <li><a href="#about">品牌实力</a></li>
+        <li><a href="#service">产品精服务</a></li>
+        <li><a href="#news">产品精资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系产品精</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="container hero-inner">
+    <div>
+      <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#fff;">产品精 · 官方站点</span>
+      <h1 id="heroTitle">产品精 &nbsp;让每一次选品都落在品质与效率的交汇点</h1>
+      <p class="lead">产品精是专注产品精选品与供应链协同的品牌平台。从需求梳理、样品验证到批量交付，产品精以可追溯的产品精品控体系和透明的价格结构，帮助企业与个人买家更稳妥地完成采购决策。</p>
+      <ul class="hero-tags">
+        <li>产品精选品</li>
+        <li>产品精品控</li>
+        <li>产品精商城</li>
+        <li>产品精批发</li>
+        <li>产品精官网直连</li>
+      </ul>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#selection">浏览产品精选品</a>
+        <a class="btn btn-ghost" href="#contact">预约产品精顾问</a>
+      </div>
+      <dl class="stats">
+        <div><dt>1,860+</dt><dd>合作供应与品牌方</dd></div>
+        <div><dt>42 项</dt><dd>产品精品控检查点</dd></div>
+        <div><dt>7 天</dt><dd>打样与验证周期</dd></div>
+        <div><dt>98.4%</dt><dd>交付准时率</dd></div>
+      </dl>
+    </div>
+    <figure class="hero-card">
+      <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=900&q=80" alt="产品精品控团队在仓库检查产品包装与批次标签" loading="lazy" width="900" height="620">
+      <figcaption>产品精品控现场：每一批入仓货品均完成外观、批次与包装三联核对。</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="selection" aria-labelledby="selTitle">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">精选货盘</span>
+      <h2 id="selTitle">产品精精选品：按场景与需求快速筛选</h2>
+      <p>产品精选品覆盖日用百货、数码配件、家居收纳与礼赠定制四大方向。使用标签筛选或关键词搜索，实时查看符合条件的产品精货盘，并通过点赞与收藏标记关注项。</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="chip active" data-cat="all">全部</button>
+      <button class="chip" data-cat="daily">日用百货</button>
+      <button class="chip" data-cat="digital">数码配件</button>
+      <button class="chip" data-cat="home">家居收纳</button>
+      <button class="chip" data-cat="gift">礼赠定制</button>
+      <div class="search-box">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索产品精精选品</label>
+        <input id="searchInput" type="search" placeholder="搜索产品精选品，如 收纳 / 充电" autocomplete="off">
+      </div>
+    </div>
+
+    <p class="filter-tip" id="filterTip" role="status" aria-live="polite"></p>
+
+    <div class="grid" id="cardGrid">
+      <article class="card" data-cat="daily" data-keywords="日用 洗护 居家 清洁">
+        <img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=700&q=80" alt="产品精日用百货系列中的洗护清洁组合套装" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="tag">日用百货</span>
+          <h3>家居洗护清洁组合</h3>
+          <p class="meta">MOQ 200 件 · 支持分批发货</p>
+          <p class="desc">产品精联合工厂定制的低敏洗护配方，包装采用可回收材质，适合社区团购与门店陈列。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-count="128" aria-label="为家居洗护清洁组合点赞">👍 <span>128</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="digital" data-keywords="数码 充电 数据线 快充">
+        <img src="https://images.unsplash.com/photo-1585338107529-13afc5f02586?auto=format&fit=crop&w=700&q=80" alt="产品精数码配件中的快充数据线与充电头组合" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="tag">数码配件</span>
+          <h3>多接口快充组合</h3>
+          <p class="meta">MOQ 300 件 · 含 3C 认证报告</p>
+          <p class="desc">氮化镓方案搭配编织线材，产品精美完善测每批温升与插拔寿命，降低售后投诉率。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-count="96" aria-label="为多接口快充组合点赞">👍 <span>96</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="home" data-keywords="家居 收纳 折叠 空间">
+        <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=700&q=80" alt="产品精家居收纳系列的折叠收纳箱与小户型整理方案" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="tag">家居收纳</span>
+          <h3>折叠收纳箱三件套</h3>
+          <p class="meta">MOQ 150 套 · 支持彩盒印刷</p>
+          <p class="desc">产品精针对小户型设计，折叠后厚度不足 5 厘米，承重测试达 15 公斤，入户更省空间。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-count="152" aria-label="为折叠收纳箱三件套点赞">👍 <span>152</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="gift" data-keywords="礼赠 定制 企业 伴手礼">
+        <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=700&q=80" alt="产品精企业礼赠定制方案展示的礼盒与卡片" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="tag">礼赠定制</span>
+          <h3>企业礼赠定制礼盒</h3>
+          <p class="meta">MOQ 100 套 · 含打样与烫印</p>
+          <p class="desc">产品精提供从选品组合、视觉打样到仓储配送的一站式定制，节日档期可预留产能。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-count="84" aria-label="为企业礼赠定制礼盒点赞">👍 <span>84</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="daily" data-keywords="日用 厨房 餐厨 环保">
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=80" alt="产品精日用百货餐厨系列的不锈钢与硅胶厨具" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="tag">日用百货</span>
+          <h3>餐厨轻厨具套装</h3>
+          <p class="meta">MOQ 240 套 · 可选两种配色</p>
+          <p class="desc">食品级硅胶与不锈钢组合，产品精安排第三方检测，包装附使用说明与保养卡。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-count="71" aria-label="为餐厨轻厨具套装点赞">👍 <span>71</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="digital" data-keywords="数码 桌面 支架 办公">
+        <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=700&q=80" alt="产品精数码配件中的铝合金笔记本支架实拍" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="tag">数码配件</span>
+          <h3>铝合金桌面支架</h3>
+          <p class="meta">MOQ 300 件 · 阳极氧化配色</p>
+          <p class="desc">适合远程办公与学习场景，产品精在结构稳固性与转角工艺上有专门标准。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-count="63" aria-label="为铝合金桌面支架点赞">👍 <span>63</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="home" data-keywords="家居 衣帽 挂架 玄关">
+        <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=700&q=80" alt="产品精家居收纳系列的玄关衣帽挂架陈列" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="tag">家居收纳</span>
+          <h3>玄关衣帽挂架</h3>
+          <p class="meta">MOQ 180 件 · 免打孔安装</p>
+          <p class="desc">产品精适配租房与精装房两种场景，配件包含墙面保护贴片，减少安装损伤。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-count="58" aria-label="为玄关衣帽挂架点赞">👍 <span>58</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="gift" data-keywords="礼赠 节庆 文化 文创">
+        <img src="https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=700&q=80" alt="产品精节庆文创礼赠套装的开盒陈列效果" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="tag">礼赠定制</span>
+          <h3>节庆文创礼赠套装</h3>
+          <p class="meta">MOQ 120 套 · 支持腰封替换</p>
+          <p class="desc">产品精与本地文创工作室共同开发，适合年会与客户答谢场景，可配赠手写卡片。</p>
+          <div class="card-foot">
+            <button class="like-btn" data-count="77" aria-label="为节庆文创礼赠套装点赞">👍 <span>77</span></button>
+            <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="about" aria-labelledby="aboutTitle">
+  <div class="container">
+    <div class="about-grid">
+      <div>
+        <span class="eyebrow">品牌实力</span>
+        <h2 id="aboutTitle">产品精凭什么值得托付</h2>
+        <p>产品精自 2019 年起深耕产品精选品与供应协同，搭建了覆盖打样、批量生产、入库检验、仓储配送的完整链路。我们不追求品类数量的堆砌，而是把每一个上架的产品精货盘都放进可验证的标准里：材料是否合规、工艺是否稳定、包装能否承受长途运输、售后成本是否可控。</p>
+        <p>在产品精官网，所有货盘均标注最小起订量、交付周期与品控要点，让采购方在下单之前就能清楚预期。产品精的顾问团队按行业分组，具备日用品、数码配件与礼赠定制三条线的实操经验，可协助完成需求拆解与预算分配。</p>
+        <div class="pillars">
+          <div class="pillar"><strong>可追溯品控</strong><span>42 项检查点覆盖材料、结构、包装与标签。</span></div>
+          <div class="pillar"><strong>透明报价</strong><span>成本项拆分展示，避免隐性加价与模糊条款。</span></div>
+          <div class="pillar"><strong>产能协同</strong><span>多工厂排产协同，旺季优先锁定关键工序。</span></div>
+        </div>
+      </div>
+      <div class="about-media">
+        <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=900&q=80" alt="产品精仓储中心内整齐码放的货品与拣配区域" loading="lazy" width="900" height="620">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="service" aria-labelledby="serviceTitle">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">服务流程</span>
+      <h2 id="serviceTitle">四步走完产品精采购全流程</h2>
+      <p>产品精把复杂的产品精采购拆成四个可核对的阶段，每一步都有明确的交付物与确认节点，采购方可以随时查看进度。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>需求梳理</h3>
+        <p>产品精顾问与采购方共同确认使用场景、预算区间与合规要求，输出一页式需求清单。</p>
+      </div>
+      <div class="step">
+        <h3>选品与打样</h3>
+        <p>从产品精选品货盘中匹配合适款型，安排实物打样，7 天内提供样品与测试反馈。</p>
+      </div>
+      <div class="step">
+        <h3>生产与品控</h3>
+        <p>产品精驻厂或远程巡检关键工序，抽样留档，确保批量货品与样品保持一致。</p>
+      </div>
+      <div class="step">
+        <h3>交付与回访</h3>
+        <p>完成入库复核与分批发运，交付后收集使用反馈，为下一轮产品精补货提供依据。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="news" aria-labelledby="newsTitle">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">行业观察</span>
+      <h2 id="newsTitle">产品精资讯与选品笔记</h2>
+      <p>围绕产品精供应链、选品趋势与品质管理，定期整理一线观察，帮助买家把握产品精市场的节奏变化。</p>
+    </div>
+    <div class="news-layout">
+      <div class="news-list">
+        <article class="news-item">
+          <span class="date">2026 年 11 月 28 日</span>
+          <h3>产品精选品需求向“小批量、高频次”迁移</h3>
+          <p>多家渠道商反馈，单次备货量下降而补货频次上升。产品精在生产排期上因此增加了柔性小批次通道，缩短了从确认订单到出货的平均间隔，减少渠道方的库存压力。</p>
+        </article>
+        <article class="news-item">
+          <span class="date">2026 年 11 月 12 日</span>
+          <h3>产品精品控新增包装跌落与温湿循环检查</h3>
+          <p>针对长途运输中的破损问题，产品精将包装跌落测试与温湿循环检查纳入常规项目，并对易损品类提高抽检比例，帮助客户降低到仓返修与理赔成本。</p>
+        </article>
+        <article class="news-item">
+          <span class="date">2026 年 10 月 30 日</span>
+          <h3>礼赠定制档期提前，产品精开放产能预留</h3>
+          <p>受年末与春节双档期影响，礼赠定制需求集中在四季度。产品精提前开放打样与烫印产能预留，建议有定制计划的客户尽早确认视觉稿与数量区间。</p>
+        </article>
+        <article class="news-item">
+          <span class="date">2026 年 10 月 16 日</span>
+          <h3>数码配件加速环保材料替换</h3>
+          <p>在充电与支架类产品中，再生材料与无塑包装的应用比例持续提升。产品精在选品阶段同步记录材料来源与认证信息，便于采购方应对下游渠道的合规问询。</p>
+        </article>
+      </div>
+      <aside class="side-box" aria-label="产品精选品提示">
+        <h3>本期选品提示</h3>
+        <p>旺季前 6 周是确认样品的窗口期，越早锁定颜色与包装版本，越能保障交货节奏。</p>
+        <ul>
+          <li>优先确认最小起订量与补货间隔</li>
+          <li>提前核对标签与说明书版本</li>
+          <li>大宗订单预留二次抽检时间</li>
+          <li>与产品精顾问同步物流节点</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faqTitle">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faqTitle">关于产品精，你可能想先了解这些</h2>
+      <p>以下问题整理自产品精官网客户咨询记录，点击标题即可展开查看答案。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">产品精的最小起订量如何确定？<span class="arrow">›</span></button>
+        <div class="faq-a"><p>产品精各货盘的最小起订量与工艺复杂度、包装印刷方式直接相关，页面已逐项标注。若订单量低于标注值，可联系产品精顾问确认是否可安排拼单生产或选择标准包装方案。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">打样需要多久，费用是否可退？<span class="arrow">›</span></button>
+        <div class="faq-a"><p>常规品类打样周期为 5 至 7 个工作日，定制印刷与结构修改视复杂度顺延。打样费在正式下单达到约定数量后可按产品精的政策抵扣货款，具体以顾问确认单为准。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">产品精品控具体检查哪些内容？<span class="arrow">›</span></button>
+        <div class="faq-a"><p>产品精的品控覆盖材料核验、尺寸与结构、功能测试、包装强度、标签与说明书五个维度，共 42 项检查点。批量生产阶段按批次抽样，留档照片与检测记录可供采购方查阅。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">是否支持分批交付与多地配送？<span class="arrow">›</span></button>
+        <div class="faq-a"><p>支持。产品精可按采购方提供的收货地清单安排分批发运，并提供集货、贴标与分箱服务。多地配送的时效与费用在确认单中单列，避免后续争议。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">产品精商城与官网货盘是否一致？<span class="arrow">›</span></button>
+        <div class="faq-a"><p>产品精官网展示的是长期在售或重点推荐的产品精选品货盘，产品精商城在此基础上补充了限时库存与余料批次。两者共用同一套品控标准与报价规则。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" aria-labelledby="contactTitle">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2 id="contactTitle">与产品精顾问直接沟通</h2>
+        <p>留下需求概要，产品精顾问将在 1 个工作日内联系，提供产品精选品匹配建议与初步报价区间。也可通过下方按钮复制链接，分享给团队同事共同查看。</p>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn-primary" id="openModal">提交采购需求</button>
+        <button class="btn btn-outline" id="copyLink">复制页面链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>产品精</h4>
+        <p>产品精专注产品精选品、产品精品控与供应协同，为渠道商、企业客户与个人买家提供可追溯的产品精采购服务。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#selection">产品精选品</a></li>
+          <li><a href="#service">服务流程</a></li>
+          <li><a href="#news">产品精资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>业务方向</h4>
+        <ul>
+          <li><a href="#selection">产品精批发</a></li>
+          <li><a href="#selection">产品精商城</a></li>
+          <li><a href="#selection">礼赠定制</a></li>
+          <li><a href="#about">品牌实力</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系产品精</h4>
+        <ul>
+          <li>服务热线：400-880-6620</li>
+          <li>邮箱：service@chanpinjing.example</li>
+          <li>地址：深圳市南山区精工路 88 号产品精大厦</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 产品精官网 · 保留所有权利</span>
+      <span>产品精选品 · 产品精品控 · 产品精供应协同</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-bar">
+  <button class="float-btn" id="topBtn" title="回到顶部" aria-label="回到顶部">↑</button>
+  <button class="float-btn" id="toTop" title="返回本页顶部" aria-label="返回本页顶部">顶</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交产品精采购需求</h3>
+    <p style="font-size:.9rem;color:#4a5f62;margin-top:0;">填写简要需求后，产品精顾问将与您确认细节。</p>
+    <form id="demandForm">
+      <label for="fName">联系人</label>
+      <input id="fName" type="text" placeholder="请输入姓名或称呼" required>
+      <label for="fPhone">联系方式</label>
+      <input id="fPhone" type="text" placeholder="手机号或邮箱" required>
+      <label for="fCat">意向方向</label>
+      <select id="fCat">
+        <option>产品精选品 · 日用百货</option>
+        <option>产品精选品 · 数码配件</option>
+        <option>产品精选品 · 家居收纳</option>
+        <option>产品精选品 · 礼赠定制</option>
+      </select>
+      <label for="fMsg">需求说明</label>
+      <textarea id="fMsg" rows="3" placeholder="例如：数量区间、交付城市、期望到货时间"></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-outline" id="closeModal">取消</button>
+        <button type="submit" class="btn btn-primary">提交需求</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 卡片筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterTip = document.getElementById('filterTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(!kw && currentCat === 'all'){
+      filterTip.textContent = '当前展示全部 ' + cards.length + ' 个产品精选品货盘。';
+    } else {
+      filterTip.textContent = '共匹配到 ' + visible + ' 个产品精选品货盘' + (kw ? '（关键词：' + kw + '）' : '') + '。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入产品精收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  var demandForm = document.getElementById('demandForm');
+
+  function openM(){ modalMask.classList.add('show'); document.getElementById('fName').focus(); }
+  function closeM(){ modalMask.classList.remove('show'); }
+
+  openModal.addEventListener('click', openM);
+  closeModal.addEventListener('click', closeM);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeM(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeM(); });
+
+  demandForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeM();
+    showToast('需求已提交，产品精顾问将尽快联系您');
+    demandForm.reset();
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可分享给同事');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制，可分享给同事'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  document.getElementById('topBtn').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
